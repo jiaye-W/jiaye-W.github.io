@@ -24,10 +24,11 @@ A collection of memorable photos of mine: under constructions. -->
 
 ### Musics
 - [Rachmaninov Piano Concerto No.2 ](https://www.youtube.com/watch?v=uT_ZhhQeudY), played by Sviatoslav Richter
-- [市集](https://www.youtube.com/watch?v=LUbg-bwq03E), by 胡偉立 (William Wu Wai-lap)
-- 冀西南林路行, by 万能青年旅店 (Omnipotent Youth Society)
-- OST of Death Note, by Yoshihisa Hirano and Hideki Taniuchi
-- The Dark Side of the Moon, by Pink Floyd
+- [市集](https://www.youtube.com/watch?v=LUbg-bwq03E), 胡偉立 (William Wu Wai-lap)
+- 冀西南林路行, 万能青年旅店 (Omnipotent Youth Society)
+- OST of Death Note, 平野 義久 と 谷内 秀基
+- The Dark Side of the Moon, Pink Floyd
+- Группа крови, Кино
 
 <!-- ### Algorithms
 - Gale-Shapley algorithm
